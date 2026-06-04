@@ -1,0 +1,12 @@
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+motor==3.6.0
+redis[asyncio]==5.2.1
+pydantic-settings==2.6.1
+pymongo>=4.9,<4.10
+
+# Testing
+httpx==0.28.0
+pytest==8.3.4
+pytest-asyncio==0.24.0
+anyio==4.7.0
